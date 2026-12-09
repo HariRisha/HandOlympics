@@ -29,24 +29,24 @@ function setupBasketball(world, s1, s2) {
   });
 
   // RIGHT HOOP (Player 1 scores)
-  hoop1 = Matter.Bodies.circle(width - 100, 200, 25, {
+  hoop1 = Matter.Bodies.circle(width * 0.95, height * 0.65, 25, {
     isStatic: true,
     isSensor: true,
   });
 
   // LEFT HOOP (Player 2 scores)
-  hoop2 = Matter.Bodies.circle(100, 200, 25, {
+  hoop2 = Matter.Bodies.circle(width * 0.05, height * 0.65, 25, {
     isStatic: true,
     isSensor: true,
   });
 
   // backboard
-  backboard = Matter.Bodies.rectangle(530, 180, 10, 80, {
+  backboard = Matter.Bodies.rectangle(width * 0.95, height * 0.65, 10, 80, {
     isStatic: true,
   });
   
   // backboard 2
-  backboard2 = Matter.Bodies.rectangle(110, 180, 10, 80, {
+  backboard2 = Matter.Bodies.rectangle(width * 0.05, height * 0.65, 10, 80, {
     isStatic: true,
 });
 
@@ -128,10 +128,10 @@ function drawBasketball() {
   // scores
   fill(255,255,255);
   noStroke();
-  textSize(20);
+  textSize(40);
 
-  text("P1: " + basketballscore1, 20, 30);
-  text("P2: " + basketballscore2, width - 100, 30);
+  text("P1: " + basketballscore1, 20, 60);
+  text("P2: " + basketballscore2, width - 100, 60);
 }
 
 function hitBall(arm) {
@@ -177,6 +177,6 @@ function drawBasketballCourt() {
   ellipse(width / 2, yStart + height / 8, 100);
   
   noFill();
-  arc(80, yStart + height / 8, 100, 100, -HALF_PI, HALF_PI);
-  arc(560, yStart + height / 8, 100, 100, HALF_PI, -HALF_PI)
+  arc(width * 0.05, yStart + height / 8, 100, 100, -HALF_PI, HALF_PI);
+  arc(width * 0.95, yStart + height / 8, 100, 100, HALF_PI, -HALF_PI)
 }

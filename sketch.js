@@ -37,7 +37,7 @@ function preload() {
 }
 
 function setup() {
-  createCanvas(640, 480);
+  createCanvas(1920, 1080);
 
   // start cam capture
   capture = createCapture(VIDEO, { flipped: true });
@@ -90,7 +90,7 @@ function draw() {
   // draw the webcam and make it semi transparent 
   drawEnvironment();
   tint(255, 80);
-  image(capture, 0, 0);
+  image(capture, 0, 0, 1920, 1080);
   noTint();
   
   // hand guides if hands are missing

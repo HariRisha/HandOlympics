@@ -112,9 +112,9 @@ function drawFencing() {
 
   fill(255,255,255);
   noStroke();
-  textSize(20);
-  text("P1: " + fencingscore1, 20, 30);
-  text("P2: " + fencingscore2, width - 100, 30);
+  textSize(40);
+  text("P1: " + fencingscore1, 20, 60);
+  text("P2: " + fencingscore2, width - 100, 60);
 }
 
 function drawSword(sword) {
@@ -146,14 +146,14 @@ function drawFencingStrip() {
   // strip
   fill(180);
   rectMode(CENTER);
-  rect(width / 2, yStart + height / 8, width * 0.6, 80);
+  rect(width / 2, yStart + height / 6, width * 0.6, 80);
 
   // center line
   stroke(255);
   line(
     width / 2,
-    yStart + height / 8 - 40,
+    yStart + height / 6 + 20,
     width / 2,
-    yStart + height / 8 + 40
+    yStart + height / 8 + 20
   );
 }

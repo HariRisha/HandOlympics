@@ -22,12 +22,12 @@ function setupFootball(world, s1, s2) {
   });
 
   // create goals
-  goalLeft = Matter.Bodies.rectangle(40, height - 80, 60, 120, {
+  goalLeft = Matter.Bodies.rectangle(40, height - 150, 60, 120, {
     isStatic: true,
     isSensor: true,
   });
 
-  goalRight = Matter.Bodies.rectangle(width - 40, height - 80, 60, 120, {
+  goalRight = Matter.Bodies.rectangle(width - 40, height - 150, 60, 120, {
     isStatic: true,
     isSensor: true,
   });
@@ -105,8 +105,8 @@ function drawFootball() {
 
   fill(255, 255, 255);
   noStroke();
-  textSize(20);
-  text(scoreLeft + " : " + scoreRight, width / 2 - 20, 30);
+  textSize(50);
+  text(scoreLeft + " : " + scoreRight, width / 2 - 50, 100);
 }
 
 function updateFootball() {}
